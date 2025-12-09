@@ -1,0 +1,16 @@
+{
+    "version": 1.0,
+    "DIBunkerGen_MaxItems": 10,
+    "LootList": [
+        {
+            "Name": "Paper",
+            "Quantity": 2,
+            "Chance": 1.0
+        },
+        {
+            "Name": "Canteen",
+            "Quantity": 1,
+            "Chance": 0.5
+        }
+    ]
+}
